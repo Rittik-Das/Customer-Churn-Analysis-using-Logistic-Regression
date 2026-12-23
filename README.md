@@ -51,6 +51,24 @@ Customer-Churn-Analysis-using-Logistic-Regression/
 ├── requirements.txt                   <- Python environment dependencies
 └── README.md                          <- Project overview and documentation
 ```
+---
+
+## Environment Setup & Execution
+
+```powershell
+# 1. Create the virtual environment
+python -m venv .venv
+
+# 2. Activate it
+.\.venv\Scripts\Activate.ps1
+
+# 3. Upgrade packaging tools
+python -m pip install --upgrade pip setuptools wheel
+
+# 4. Install project dependencies
+python -m pip install -r requirements.txt
+```
+> **Windows Path-Length Tip:** If `pip` fails while installing `jupyter`/`jedi` due to the 260-character path limit, enable Windows Long Paths once in an Administrator PowerShell (`New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" -Name "LongPathsEnabled" -Value 1 -PropertyType DWORD -Force`) and restart.
 
 ---
 
